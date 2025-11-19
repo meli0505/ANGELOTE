@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Información del Básquet</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: white;
+        }
+
+        /* MENU SUPERIOR */
+        nav {
+            width: 100%;
+            background: #ff8400;
+            padding: 15px 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            text-align: center;
+            z-index: 10;
+        }
+
+        nav a {
+            color: black;
+            margin: 0 20px;
+            font-size: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        /* CONTENEDORES */
+        .seccion {
+            max-width: 900px;
+            margin: 100px auto 50px auto;
+            background: rgba(255, 255, 255, 0.07);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 5px solid #ff8400;
+        }
+
+        .seccion img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+            border: 2px solid #ff8400;
+        }
+
+        h2 {
+            color: #ff8400;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* BOTONES CONECTORES */
+        .boton {
+            display: inline-block;
+            background: #ff8400;
+            padding: 12px 20px;
+            margin: 20px 10px 0 0;
+            color: black;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background: #ffa94d;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENU DE SECCIONES -->
+    <nav>
+        <a href="#historia">Historia</a>
+        <a href="#reglas">Reglas</a>
+        <a href="#jugadores">Jugadores</a>
+        <a href="#galeria">Galería</a>
+    </nav>
+
+    <!-- SECCIÓN 1 -->
+    <section id="historia" class="seccion">
+        <h2>📘 Historia del Básquetbol</h2>
+        <p>
+            El baloncesto fue creado en 1891 por James Naismith. Su objetivo era crear un 
+            deporte que pudiera practicarse bajo techo durante el invierno.
+        </p>
+        <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86" alt="Historia del básquet">
+    </section>
+
+    <!-- SECCIÓN 2 -->
+    <section id="reglas" class="seccion">
+        <h2>📏 Reglas Básicas</h2>
+        <p>
+            El baloncesto se juega con dos equipos de cinco jugadores. El objetivo es encestar 
+            el balón en la canasta del equipo contrario.
+        </p>
+        <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d" alt="Reglas del básquet">
+    </section>
+
+    <!-- SECCIÓN 3 -->
+    <section id="jugadores" class="seccion">
+        <h2>⭐ Jugadores Legendarios</h2>
+        <p>
+            Algunos jugadores icónicos del baloncesto son Michael Jordan, Kobe Bryant, LeBron James 
+            y Shaquille O'Neal.
+        </p>
+        <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524e" alt="Jugadores famosos">
+    </section>
+
+    <!-- SECCIÓN 4 -->
+    <section id="galeria" class="seccion">
+        <h2>🖼️ Galería de Imágenes</h2>
+        <img src="https://images.unsplash.com/photo-1505666287802-931dc83948e2">
+        <img src="https://images.unsplash.com/photo-1509223197845-458d87318791">
+    </section>
+
+    <section class="seccion" style="text-align:center;">
+        <h2>🔗 Conectores</h2>
+        <a class="boton" href="basquet.html">⏪ Regresar a la página principal</a>
+        <a class="boton" href="cocina.html">Ir a Página de Cocina</a>
+        <a class="boton" href="#historia">Ir al Inicio</a>
+    </section>
+
+</body>
+</html>
+
